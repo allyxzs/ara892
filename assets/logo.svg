@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<rect width="240" height="240" rx="28" fill="#b9b4a8"/>
+<path d="M0 60H240M0 120H240M0 180H240M60 0V60M180 0V60M120 60V120M60 120V180M180 120V180M120 180V240" stroke="#00000022" stroke-width="4"/>
+<text x="122" y="152" font-family="Arial Black,Arial" font-size="104" font-weight="900" text-anchor="middle" fill="#1c1c22">M</text>
+<text x="116" y="146" font-family="Arial Black,Arial" font-size="104" font-weight="900" text-anchor="middle" fill="#e53888" stroke="#1c1c22" stroke-width="4">M</text>
+<rect x="176" y="168" width="30" height="46" rx="5" fill="#12b5a5" stroke="#1c1c22" stroke-width="3"/>
+<rect x="176" y="156" width="30" height="13" rx="4" fill="#2b2b33"/>
+<text x="24" y="222" font-family="monospace" font-size="22" font-weight="bold" fill="#26241f">892</text>
+</svg>
