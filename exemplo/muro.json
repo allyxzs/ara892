@@ -1,0 +1,18 @@
+{
+  "palavra": "MURO VIVO",
+  "conceito": "letras blocadas turquesa/magenta/amarelo sobre concreto aparente",
+  "largura_m": 12,
+  "altura_m": 3.2,
+  "demoes": 2,
+  "cores": ["turquesa rio", "magenta choque", "amarelo sol", "preto fosco", "branco neve"],
+  "permissao": {
+    "autorizacao_proprietario": true,
+    "conceito_aprovado": true,
+    "sem_patrimonio": true,
+    "vizinhanca_avisada": true,
+    "horario_combinado": true,
+    "epi_e_andaime": true,
+    "residuo_previsto": true,
+    "registro_fotografico": false
+  }
+}
